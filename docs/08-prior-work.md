@@ -1,10 +1,12 @@
 # Prior work — WuodOdhis
 
-BSc in Electrical Engineering; software and blockchain builder. Public CKB-ecosystem work. This page lists public repositories and merged pull requests only; private work and non-CKB projects are not listed. Last updated 2026-11-18.
+BSc in Electrical Engineering; software and blockchain builder. Public CKB-ecosystem work. This page lists public repositories and merged pull requests only; private work and non-CKB projects are not listed. Last updated 2026-12-16.
 
 ## KeyMe — PSCT and the offline signer
 
 Open standard for partially signed CKB transactions and a reference offline signer. The repository contains the PSCT v0 specification, the verifier, the coordinator, the signer, 68 tests, 13 offline fixtures, a second Rust implementation that reproduces `tx_hash` and `full_tx_hash` byte-for-byte on 3/3 vectors, and recorded testnet and devnet runs.
+
+The PSCT v0 specification and the reference implementation (verifier, coordinator, signer and tests) were written by duongja as a paid contractor. WuodOdhis conceived the project and leads it.
 
 - Repository: https://github.com/WuodOdhis/keyme
 - Testnet: transfer at block 23,084,406; 2-of-3 payout at block 23,086,201

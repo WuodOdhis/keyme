@@ -185,7 +185,7 @@ This grant is not a promise of a company or a retail product. It proves the desi
 
 ## Why me
 
-I am WuodOdhis. I lead the software side: the PSCT spec, verifier, coordinator, signer and the firmware application. I hold a BSc in Electrical Engineering, which gives me the vocabulary to work across the hardware/software boundary.
+I am WuodOdhis. I conceived KeyMe and lead the project, including the firmware application and integration. The PSCT v0 specification and the reference implementation (verifier, coordinator, signer and tests) were written by duongja as a paid contractor. I hold a BSc in Electrical Engineering, which gives me the vocabulary to work across the hardware/software boundary.
 
 ### Hardware lead
 
@@ -197,7 +197,7 @@ I am not doing the hardware half alone. moshte ([@xmoshte](https://github.com/xm
 - [CBC](https://github.com/xmoshte/CBC_hw) — KiCad design files for the Chord Board Controller, with [ZMK firmware](https://github.com/xmoshte/cbc_fw).
 - [Semgdaq](https://github.com/xmoshte/semgdaq_fw) — PCB manufacturing files, firmware and applications for a biosignals board.
 
-He owns the carrier board, power path, enclosure, assembly and bring-up; I own the PSCT verifier, firmware application, host tool and tests. The $7,638 development budget is shared between us; the hardware BOM is separate.
+He owns the carrier board, power path, enclosure, assembly and bring-up; I own the firmware application, host tool, integration and release. The PSCT v0 specification and reference implementation were written by duongja as a paid contractor; he is not on the team, not in the budget, and receives no part of this grant. The $7,638 development budget is shared between WuodOdhis and xmoshte; the hardware BOM is separate.
 
 The public CKB work below is the base this proposal builds on.
 
@@ -211,7 +211,7 @@ The public CKB work below is the base this proposal builds on.
 | CKB Agent Lock | Web2-to-Web3 claim flow with a custom RISC-V lock on CKB-VM | [repo](https://github.com/WuodOdhis/agentckblock) |
 | ForecastCKB | CKB pilot for auditable AI benchmark records; commit-reveal and independent verification | [repo](https://github.com/WuodOdhis/forecastckb) |
 
-I wrote the PSCT spec, the verifier, the coordinator, the signer and the tests. The device firmware will be a port of the same rules against the same vectors. The 2021 draft stopped at the design; this is the implementation.
+The PSCT spec and the reference implementation (verifier, coordinator, signer and tests) were written by duongja as a paid contractor. I conceived KeyMe and lead the project. The device firmware will be a port of the same rules against the same vectors. The 2021 draft stopped at the design; this is the implementation.
 
 Full public record: [docs/08-prior-work.md](https://github.com/WuodOdhis/keyme/blob/main/docs/08-prior-work.md).  
 Team and hardware portfolio: [docs/09-team.md](https://github.com/WuodOdhis/keyme/blob/main/docs/09-team.md).

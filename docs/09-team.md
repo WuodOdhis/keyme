@@ -1,8 +1,8 @@
 # Team
 
-## WuodOdhis — software, firmware, PSCT
+## WuodOdhis — project lead, firmware application, integration
 
-Author of the PSCT specification, verifier, coordinator, signer and tests. BSc in Electrical Engineering.
+Conceived KeyMe and leads the project. Owns the firmware application, host QR tool, integration and release. BSc in Electrical Engineering.
 
 Public CKB work: KeyMe, CKBuilders, Reflections of a CKBuilder, CellScript swap builder, Fiber LSP, CKB Agent Lock and ForecastCKB. The full record is in [`docs/08-prior-work.md`](08-prior-work.md).
 
@@ -26,9 +26,14 @@ Hardware engineer, long-time friend and collaborator. Public hardware work:
 | SpOil-CC | STM32Cube firmware for the SpOil-CC hardware | https://github.com/xmoshte/SpOil-CC_fw |
 | Biosignals Cobot | Design files and documentation for a biosignals-controlled robotic arm | https://github.com/xmoshte/Biosignals_Cobot |
 
+## duongja ([@duongja](https://github.com/duongja)) — contracted software engineer (not on the grant)
+
+Wrote the PSCT v0 specification and the reference implementation (verifier, coordinator, signer and tests) as a paid contractor. Not a team member, not in the budget, and receives no part of this grant.
+
 ## Split of work
 
 - **xmoshte:** carrier board, power path, battery/USB-C, enclosure, assembly, bring-up and hardware test.
-- **WuodOdhis:** PSCT verifier, firmware application, host QR tool, tests and release.
+- **WuodOdhis:** firmware application, host QR tool, integration and release.
+- **duongja (contractor):** PSCT v0 specification and reference implementation (verifier, coordinator, signer and tests).
 
-The $7,638 development budget is shared between the two of us. The hardware BOM is separate and kept at cost.
+The $7,638 development budget is shared between WuodOdhis and xmoshte. duongja was paid separately as a contractor and receives no part of it. The hardware BOM is separate and kept at cost.
